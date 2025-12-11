@@ -1,6 +1,10 @@
 import google.generativeai as genai
 import json
 import os
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
 
 def analyze_sentiment(text: str) -> dict:
     """

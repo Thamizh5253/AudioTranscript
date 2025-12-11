@@ -41,12 +41,14 @@ Set your Google Gemini API key:
 
 ```bash
 export GEMINI_API_KEY="your-api-key-here"
+export ASSEMBLYAI_API_KEY="key"
 ```
 
 Or create a `.env` file:
 
 ```
 GEMINI_API_KEY=your-api-key-here
+ASSEMBLYAI_API_KEY=key
 ```
 
 ### 5. Start the Server
