@@ -2,6 +2,11 @@ from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.responses import JSONResponse
 import tempfile
 import os
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
+
 from .whisper_service import transcribe_audio
 from .gemini_service import analyze_sentiment
 
